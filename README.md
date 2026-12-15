@@ -2,17 +2,17 @@
 
 Lãi suất tiết kiệm, giá vàng, tỷ giá ngoại tệ, giá xăng dầu và điểm chỉ số chứng khoán Việt Nam, mỗi ngày một dòng cho mỗi mã. [TinNhanh](https://tinnhanh.top/du-lieu) lấy số từ bảng giá công khai của các ngân hàng, PNJ, Vietcombank, Saigon Petro và DNSE, rồi đưa lên kho này mỗi tối.
 
-Cập nhật lần cuối: 14/12/2026 23:05 (giờ Việt Nam).
+Cập nhật lần cuối: 15/12/2026 23:05 (giờ Việt Nam).
 
 ## Các file
 
 | File | Nội dung | Từ ngày | Đến ngày | Số dòng |
 |---|---|---|---|---:|
-| [data/lai-suat.csv](data/lai-suat.csv) | Lãi suất tiết kiệm theo ngày của 8 ngân hàng | 09/11/2026 | 14/12/2026 | 3.314 |
-| [data/gia-vang.csv](data/gia-vang.csv) | Giá vàng miếng SJC và vàng nhẫn theo ngày | 02/11/2026 | 14/12/2026 | 86 |
-| [data/ty-gia.csv](data/ty-gia.csv) | Tỷ giá ngoại tệ Vietcombank theo ngày | 02/11/2026 | 14/12/2026 | 344 |
-| [data/gia-xang.csv](data/gia-xang.csv) | Giá xăng dầu bán lẻ theo ngày | 09/11/2026 | 14/12/2026 | 144 |
-| [data/chi-so.csv](data/chi-so.csv) | Điểm đóng cửa VN-Index, VN30, HNX-Index, UPCoM-Index | 10/08/2026 | 14/12/2026 | 348 |
+| [data/lai-suat.csv](data/lai-suat.csv) | Lãi suất tiết kiệm theo ngày của 8 ngân hàng | 09/11/2026 | 15/12/2026 | 3.407 |
+| [data/gia-vang.csv](data/gia-vang.csv) | Giá vàng miếng SJC và vàng nhẫn theo ngày | 02/11/2026 | 15/12/2026 | 88 |
+| [data/ty-gia.csv](data/ty-gia.csv) | Tỷ giá ngoại tệ Vietcombank theo ngày | 02/11/2026 | 15/12/2026 | 352 |
+| [data/gia-xang.csv](data/gia-xang.csv) | Giá xăng dầu bán lẻ theo ngày | 09/11/2026 | 15/12/2026 | 148 |
+| [data/chi-so.csv](data/chi-so.csv) | Điểm đóng cửa VN-Index, VN30, HNX-Index, UPCoM-Index | 10/08/2026 | 15/12/2026 | 352 |
 
 ## Định dạng
 
